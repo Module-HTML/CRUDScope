@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CRUDScope - Sistema de Tareas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>CRUDScope</h1>
+        <p>Sistema de gestión <abbr title="Create, Read, Update, Delete">CRUD</abbr></p>
+    </header>
+
+    <nav>
+        <a href="#crear">Nueva Tarea</a>
+        <a href="#listado">Mis Tareas</a>
+        <a href="#multimedia">Tutoriales</a>
+        <a href="#info">Info</a>
+    </nav>
+
+    <main>
+        <section id="crear">
+            <h2>Nueva Tarea</h2>
+            <form>
+                <label>Título <mark>*</mark>
+                    <input type="text" name="titulo" required>
+                </label>
+
+                <label>Descripción
+                    <textarea name="desc" rows="3"></textarea>
+                </label>
+
+                <label>Prioridad (1-5) <mark>*</mark>
+                    <input type="number" name="prioridad" min="1" max="5" required>
+                </label>
+
+                <label>Fecha límite
+                    <input type="date" name="fecha">
+                </label>
+
+                <label>Estado
+                    <select name="estado">
+                        <option>Pendiente</option>
+                        <option>En Proceso</option>
+                        <option>Completada</option>
+                    </select>
+                </label>
+
+                <button type="submit">Crear</button>
+            </form>
+
+            <h3>Pasos:</h3>
+            <ol>
+                <li>Completa el título</li>
+                <li>Asigna prioridad del 1 al 5</li>
+                <li>Selecciona fecha (opcional)</li>
+                <li>Presiona <kbd>Crear</kbd></li>
+            </ol>
+        </section>
+
+        <section id="listado">
+            <h2>Listado de Tareas</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Título</th>
+                        <th>Prioridad</th>
+                        <th>Fecha</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>001</td>
+                        <td>
+                            <article>
+                                <h3>Módulo de autenticación</h3>
+                                <p>Sistema de login con <strong>JWT</strong></p>
+                                <time datetime="2025-01-15">15 Ene 2025</time>
+                            </article>
+                        </td>
+                        <td>5</td>
+                        <td><time datetime="2025-01-10">10/01/25</time></td>
+                        <td><mark>En Proceso</mark></td>
+                        <td>
+                            <button>Editar</button>
+                            <button>Eliminar</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>002</td>
+                        <td>
+                            <article>
+                                <h3>Diseño UI/UX</h3>
+                                <p>Wireframes en <em>Figma</em></p>
+                                <time datetime="2025-01-20">20 Ene 2025</time>
+                            </article>
+                        </td>
+                        <td>3</td>
+                        <td><time datetime="2025-01-12">12/01/25</time></td>
+                        <td>Pendiente</td>
+                        <td>
+                            <button>Editar</button>
+                            <button>Eliminar</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>003</td>
+                        <td>
+                            <article>
+                                <h3>Documentar API</h3>
+                                <p>Endpoints con <u>Swagger</u></p>
+                                <time datetime="2025-01-18">18 Ene 2025</time>
+                            </article>
+                        </td>
+                        <td>4</td>
+                        <td><time datetime="2025-01-11">11/01/25</time></td>
+                        <td>Completada</td>
+                        <td>
+                            <button>Editar</button>
+                            <button>Eliminar</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Estados:</h3>
+            <ul>
+                <li><strong>Pendiente:</strong> No iniciada</li>
+                <li><strong>En Proceso:</strong> En desarrollo</li>
+                <li><strong>Completada:</strong> Finalizada</li>
+            </ul>
+        </section>
+
+        <section id="multimedia">
+            <h2>Tutoriales</h2>
+
+            <h3>Audio</h3>
+            <audio controls>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                Tu navegador no soporta audio.
+            </audio>
+
+            <h3>Video</h3>
+            <video controls width="600">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Tu navegador no soporta video.
+            </video>
+
+            <h3>Captura</h3>
+            <img src="https://placehold.co/600x300/2563eb/fff?text=Dashboard+CRUDScope" alt="Dashboard CRUDScope"
+                width="600">
+        </section>
+
+        <aside>
+            <h2>Tips</h2>
+            <p><strong>Sabías que...</strong></p>
+            <ul>
+                <li>Usa <kbd>Ctrl+N</kbd> para nueva tarea</li>
+                <li>Las prioridades 4-5 son <mark>urgentes</mark></li>
+                <li>Se guarda cada 30 segundos</li>
+            </ul>
+        </aside>
+
+        <section id="info">
+            <h2>Acerca de</h2>
+            <p>CRUDScope es un <strong>sistema de tareas</strong> para demostrar operaciones <abbr
+                    title="Create, Read, Update, Delete">CRUD</abbr> con HTML5.</p>
+            <p>Más info en <a href="https://developer.mozilla.org/es/">MDN Web Docs</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>© 2025 CRUDScope</strong></p>
+        <address>
+            Desarrollado por: Juan José Sanchez <br>
+            Email: <a href="mailto:contacto@crudscope.com">jqydjdj@gmail.com</a><br>
+            Medellín, Colombia
+        </address>
+    </footer>
+</body>
+
+</html>
